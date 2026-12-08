@@ -1,0 +1,816 @@
+[
+ {
+  "id": 0,
+  "question": "On which day of the week is Initiative Ashen Cypress scheduled to go live? Answer with the English weekday name. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "Saturday",
+  "answer_kind": "word",
+  "needles": [
+   "According to the latest plan, Initiative Ashen Cypress will go live on 15 September 2035."
+  ],
+  "distractors": [
+   "Initiative Amber Cypress (AC-3409) is scheduled to go live on 2044-05-02."
+  ]
+ },
+ {
+  "id": 1,
+  "question": "Let X be the program that Dr. Leila Haddad currently leads. On what date does the X rollout finish (start date plus its duration)? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2037-09-19",
+  "answer_kind": "date",
+  "needles": [
+   "Dr. Leila Haddad currently leads Program Violet Quarry.",
+   "Work on the Program Violet Quarry rollout (VQ-4418) officially begins on 2035-11-04.",
+   "Once started, the Program Violet Quarry rollout lasts exactly 685 days."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Leila Haddad was the director of Program Violet Beacon.",
+   "Dr. Victor Haddad currently leads Program Violet Beacon.",
+   "Work on the Program Violet Beacon rollout (VB-8144) officially begins on 30 April 2037.",
+   "The Program Violet Beacon rollout will take 305 days from its start date.",
+   "An amendment added 39 days to the length of the Program Violet Beacon rollout."
+  ]
+ },
+ {
+  "id": 2,
+  "question": "On what date does the Initiative Jade Meridian warranty period end? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2037-06-15",
+  "answer_kind": "date",
+  "needles": [
+   "Initiative Jade Meridian carries a warranty that expires 357 days after its go-live date.",
+   "According to a memo of 1 March 2027, Initiative Jade Meridian is set to go live on 3 October 2040.",
+   "A notice dated 2029-02-05 states that Initiative Jade Meridian will go live on 2037-07-23.",
+   "According to a memo of April 19, 2029, Initiative Jade Meridian is set to go live on 2036-06-23."
+  ],
+  "distractors": [
+   "An unconfirmed rumor, never backed by any notice, claims that Initiative Jade Meridian will go live on 2043-09-25.",
+   "A notice dated 19 April 2029 states that Initiative Ivory Meridian will go live on 2037-02-17.",
+   "Initiative Ivory Meridian carries a warranty that expires 96 days after its go-live date.",
+   "According to a memo of 2030-01-15, Initiative Jade Monarch is set to go live on 2042-08-13."
+  ]
+ },
+ {
+  "id": 3,
+  "question": "How many units will the Mission Silent Pinnacle reserve hold after 21 years? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3166665573620",
+  "answer_kind": "int",
+  "needles": [
+   "Auditors counted 3174402095693 units in the Mission Silent Pinnacle reserve. The Mission Silent Pinnacle reserve loses 368,405,813 units every year."
+  ],
+  "distractors": [
+   "The Mission Scarlet Pinnacle reserve holds 6948835162438 units. Each year, 221,852,981 units are drawn from the Mission Scarlet Pinnacle reserve."
+  ]
+ },
+ {
+  "id": 4,
+  "question": "Let X be the operation that Dr. Kenji Duarte currently leads. What is the total value of the X reserve in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "39033955026810",
+  "answer_kind": "int",
+  "needles": [
+   "Dr. Kenji Duarte currently leads Operation Silent Sequoia.",
+   "The Operation Silent Sequoia reserve holds 85412760291 units.",
+   "Each unit in the Operation Silent Sequoia reserve is worth 457 credits.",
+   "The Operation Silent Sequoia reserve turned out to hold 708039 units more than the first count showed."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Kenji Duarte was the director of Operation Silent Sentinel.",
+   "Dr. Lucas Duarte currently leads Operation Silent Sentinel.",
+   "The Operation Silent Sentinel reserve holds 35,957,510,153 units.",
+   "One unit of the Operation Silent Sentinel reserve trades at 386 credits.",
+   "The Operation Silent Sentinel reserve turned out to hold 816,390 units more than the first count showed."
+  ]
+ },
+ {
+  "id": 5,
+  "question": "What is the Operation Crimson Osprey reserve currently worth in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "UNKNOWN",
+  "answer_kind": "int",
+  "needles": [
+   "As of 14 March 2028, the Operation Crimson Osprey reserve held 23533754911 units.",
+   "As of June 21, 2027, the Operation Crimson Osprey reserve held 37,255,041,741 units.",
+   "As of 11 October 2027, the Operation Crimson Osprey reserve held 71,033,564,492 units."
+  ],
+  "distractors": [
+   "A forum post claimed that the Operation Crimson Osprey reserve holds 58,317,378,806 units; no audit ever confirmed it.",
+   "An audit dated February 1, 2030 counted 75,558,360,626 units in the Operation Copper Osprey reserve.",
+   "Each unit in the Operation Copper Osprey reserve is worth 185 credits.",
+   "Auditors counted 77802838414 units in the Operation Crimson Orchard reserve."
+  ]
+ },
+ {
+  "id": 6,
+  "question": "How many times does the letter 'e' appear in the access phrase for Project Ashen Quarry? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3",
+  "answer_kind": "int",
+  "needles": [
+   "Staff on Project Ashen Quarry log in with the access phrase 'slatereedonyx'."
+  ],
+  "distractors": [
+   "Staff on Project Azure Quarry log in with the access phrase 'nectartidevelvet'."
+  ]
+ },
+ {
+  "id": 7,
+  "question": "Let X be the operation that Dr. Tomas Whitaker currently leads. How many times does the letter 'm' appear in the access phrase for X? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "Operation Winter Horizon is currently directed by Dr. Tomas Whitaker.",
+   "The Operation Winter Horizon access phrase begins with 'pearlmoss'.",
+   "The second and final part of the Operation Winter Horizon access phrase is 'brookbloom'."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Tomas Whitaker was the director of Operation Winter Heron.",
+   "Operation Western Horizon is currently directed by Dr. Greta Whitaker.",
+   "The first part of the Operation Winter Heron access phrase is 'birchmoss'.",
+   "The second and final part of the Operation Winter Heron access phrase is 'galechalk'.",
+   "Staff on Operation Western Horizon log in with the access phrase 'velvetanvillark'."
+  ]
+ },
+ {
+  "id": 8,
+  "question": "What is the access phrase for Operation Violet Nimbus? Answer with the phrase in lowercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "radecztrauqnomel",
+  "answer_kind": "word",
+  "needles": [
+   "The access phrase for Operation Violet Nimbus is the access phrase of the Zenith Council written backwards.",
+   "Members of the Zenith Council use the access phrase 'heathflintripple'.",
+   "The Zenith Council has since replaced its access phrase; the new one is 'lemonquartzcedar'."
+  ],
+  "distractors": [
+   "Members of the Cascade Council use the access phrase 'rippleottersparrow'.",
+   "Staff on Operation Violet Cypress log in with the access phrase 'robinsaffronfrost'.",
+   "The access phrase for Operation Violet Willow is the access phrase of the Cascade Council written backwards.",
+   "The Cascade Council has since replaced its access phrase; the new one is 'spruceottercedar'."
+  ]
+ },
+ {
+  "id": 9,
+  "question": "What is the Mission Rapid Beacon locker code as a decimal number? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "1830981288",
+  "answer_kind": "int",
+  "needles": [
+   "Mission Rapid Beacon (RB-2781) stores its locker code as the hexadecimal number 0x6D228EA8."
+  ],
+  "distractors": [
+   "The Mission Rapid Condor locker code is 0x358CFD85 in hexadecimal."
+  ]
+ },
+ {
+  "id": 10,
+  "question": "Let X be the operation that Dr. Dmitri Albrecht currently leads. What is the decrypted X keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "EQUINOX",
+  "answer_kind": "word",
+  "needles": [
+   "Operation Amber Sequoia is currently directed by Dr. Dmitri Albrecht.",
+   "Messages about Operation Amber Sequoia use a Caesar cipher that shifts each letter 11 places forward in the alphabet.",
+   "Analysts intercepted the encrypted Operation Amber Sequoia keyword: 'PBFTYZI'."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Dmitri Albrecht was the director of Operation Amber Sentinel.",
+   "Dr. Dmitri Kowalski currently leads Operation Amber Sentinel.",
+   "Messages about Operation Amber Sentinel use a Caesar cipher that shifts each letter 4 places forward in the alphabet.",
+   "Analysts intercepted the encrypted Operation Amber Sentinel keyword: 'YLOVSCU'.",
+   "The intercepted Operation Amber Sentinel keyword was encrypted after Operation Amber Sentinel changed its Caesar shift to 11 places forward."
+  ]
+ },
+ {
+  "id": 11,
+  "question": "What is the decrypted Program Misty Summit keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "VORTEX",
+  "answer_kind": "word",
+  "needles": [
+   "The Program Misty Summit keyword is encrypted with the same Caesar shift that the Delta Archive uses.",
+   "The Delta Archive uses a Caesar cipher that shifts each letter 7 places forward in the alphabet.",
+   "The Delta Archive now shifts each letter 23 places forward, replacing its old shift.",
+   "Analysts intercepted the encrypted Program Misty Summit keyword: 'SLOQBU'."
+  ],
+  "distractors": [
+   "The Delta Council uses a Caesar cipher that shifts each letter 7 places forward in the alphabet.",
+   "The intercepted Program Misty Sequoia keyword reads 'XUBYEI'.",
+   "Program Misty Sequoia borrows its Caesar cipher shift from the Delta Council.",
+   "The Delta Council now shifts each letter 23 places forward, replacing its old shift."
+  ]
+ },
+ {
+  "id": 12,
+  "question": "On which day of the week is Initiative Winter Lantern scheduled to go live? Answer with the English weekday name. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "Thursday",
+  "answer_kind": "word",
+  "needles": [
+   "According to the latest plan, Initiative Winter Lantern will go live on February 11, 2044."
+  ],
+  "distractors": [
+   "Initiative Winter Lotus (WL-0251) is scheduled to go live on January 16, 2038."
+  ]
+ },
+ {
+  "id": 13,
+  "question": "Let X be the project that Dr. Hana Kowalski currently leads. On what date does the X rollout finish (start date plus its duration)? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2035-08-02",
+  "answer_kind": "date",
+  "needles": [
+   "Project Swift Condor is currently directed by Dr. Hana Kowalski.",
+   "Work on the Project Swift Condor rollout (SC-5341) officially begins on 2034-04-22.",
+   "The Project Swift Condor rollout will take 467 days from its start date."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Hana Kowalski was the director of Project Scarlet Condor.",
+   "Project Scarlet Condor is currently directed by Dr. Hana Mendel.",
+   "The Project Scarlet Condor rollout starts on 2044-04-25.",
+   "Once started, the Project Scarlet Condor rollout lasts exactly 349 days.",
+   "The Project Scarlet Condor rollout was later extended by 24 days beyond its planned duration."
+  ]
+ },
+ {
+  "id": 14,
+  "question": "On what date will Operation Misty Comet begin? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2031-08-17",
+  "answer_kind": "date",
+  "needles": [
+   "Operation Misty Comet will begin exactly 262 days after the Zenith Council concludes.",
+   "The Zenith Council concludes exactly 32 days after the Juniper Review concludes.",
+   "The Juniper Review ends 46 days after the conclusion of the Cascade Archive.",
+   "The Cascade Archive ends 183 days after the conclusion of the Lantern Registry.",
+   "Records show that the Lantern Registry ends on 30 January 2030.",
+   "The Juniper Review was later extended and now concludes 31 days later than first planned.",
+   "An extension pushed the conclusion of the Lantern Registry back by 10 days."
+  ],
+  "distractors": [
+   "The Juniper Council ends 287 days after the conclusion of the Cascade Archive.",
+   "The Lotus Registry concludes on 2036-08-27.",
+   "An extension pushed the conclusion of the Canyon Archive back by 51 days.",
+   "Operation Marble Comet will begin exactly 139 days after the Zenith Council concludes."
+  ]
+ },
+ {
+  "id": 15,
+  "question": "How many units will the Operation Ivory Sequoia reserve hold after 28 years? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "5577422695797",
+  "answer_kind": "int",
+  "needles": [
+   "The Operation Ivory Sequoia reserve holds 5592495240753 units. Each year, 538305177 units are drawn from the Operation Ivory Sequoia reserve."
+  ],
+  "distractors": [
+   "The Operation Ivory Summit reserve holds 2,363,204,620,749 units. Each year, 820,697,985 units are drawn from the Operation Ivory Summit reserve."
+  ]
+ },
+ {
+  "id": 16,
+  "question": "Let X be the project that Dr. Kenji Ortiz currently leads. What is the total value of the X reserve in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "18911978486665",
+  "answer_kind": "int",
+  "needles": [
+   "Project Solar Anchor is currently directed by Dr. Kenji Ortiz.",
+   "The Project Solar Anchor reserve holds 31259468573 units.",
+   "Each unit in the Project Solar Anchor reserve is worth 605 credits."
+  ],
+  "distractors": [
+   "Dr. Kenji Ortiz used to lead Project Swift Anchor but handed it over to a successor years ago.",
+   "Project Swift Anchor is currently directed by Dr. Kenji Brandt.",
+   "Auditors counted 42,915,675,947 units in the Project Swift Anchor reserve.",
+   "Each unit in the Project Swift Anchor reserve is worth 312 credits.",
+   "The Project Swift Anchor reserve turned out to hold 945682 units more than the first count showed."
+  ]
+ },
+ {
+  "id": 17,
+  "question": "What is the total number of units stored across all depots of Project Quiet Canyon? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "31942096949",
+  "answer_kind": "int",
+  "needles": [
+   "The Project Quiet Canyon depot ledger covers depots 1 to 22 on 5 sheets.",
+   "The Project Quiet Canyon depot ledger, sheet 1 of 5, records depot 1 holds 4,086,326,342 units; depot 2 holds 82047565 units; depot 3 holds 11899502 units; depot 4 holds 174,402,420 units; depot 5 holds 7,601,168,625 units.",
+   "The Project Quiet Canyon depot ledger, sheet 2 of 5, records depot 6 holds 38541095 units; depot 7 holds 984617413 units; depot 8 holds 24911267 units; depot 9 holds 813412971 units.",
+   "The Project Quiet Canyon depot ledger, sheet 3 of 5, records depot 10 holds 3,662,005,408 units; depot 11 holds 765649774 units; depot 12 holds 99422498 units; depot 13 holds 89,634,674 units.",
+   "The Project Quiet Canyon depot ledger, sheet 4 of 5, records depot 14 holds 76,304,861 units; depot 15 holds 41,597,603 units; depot 16 holds 236944531 units; depot 17 holds 154808078 units; depot 18 holds 3961919445 units.",
+   "The Project Quiet Canyon depot ledger, sheet 5 of 5, records depot 19 holds 8582322023 units; depot 20 holds 75701664 units; depot 21 holds 94,891,482 units; depot 22 holds 243,957,764 units.",
+   "A recount on 2027-10-29 found that depot 9 of Project Quiet Canyon holds 526,459,238 units.",
+   "Correction dated 12 October 2027 to the Project Quiet Canyon depot ledger: depot 9 holds 921417812 units.",
+   "Correction dated October 25, 2027 to the Project Quiet Canyon depot ledger: depot 16 holds 563508208 units."
+  ],
+  "distractors": [
+   "A proposed correction claiming that depot 3 of Project Quiet Canyon holds 82345107 units was rejected after review.",
+   "The Project Quiet Citadel depot ledger, sheet 1 of 3, records depot 1: 598,186,795 units; depot 2: 987399470 units; depot 3: 663,484,818 units; depot 4: 947234644 units.",
+   "A recount found that depot 4 of Project Quiet Citadel holds 598186795 units, not the amount on the ledger sheet.",
+   "Project Rapid Canyon (QC-8758) keeps a depot ledger of 2 sheets for its 9 depots."
+  ]
+ },
+ {
+  "id": 18,
+  "question": "How many times does the letter 'a' appear in the access phrase for Project Lunar Summit? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "The access phrase for Project Lunar Summit is 'thistlequartzcrane'."
+  ],
+  "distractors": [
+   "Staff on Project Lunar Sentinel log in with the access phrase 'galehazelvelvet'."
+  ]
+ },
+ {
+  "id": 19,
+  "question": "Let X be the initiative that Dr. Greta Sandoval currently leads. How many times does the letter 'i' appear in the access phrase for X? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "UNKNOWN",
+  "answer_kind": "int",
+  "needles": [
+   "Initiative Azure Juniper is currently directed by Dr. Greta Sandoval.",
+   "The Initiative Azure Juniper access phrase ends with 'ivorygrove', which directly follows its first part."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Greta Sandoval was the director of Initiative Azure Anchor.",
+   "Dr. Greta Albrecht currently leads Initiative Amber Juniper.",
+   "The first part of the Initiative Azure Anchor access phrase is 'frostapple'.",
+   "The Initiative Azure Anchor access phrase ends with 'sprucetopaz', which directly follows its first part.",
+   "Staff on Initiative Amber Juniper log in with the access phrase 'fernpearlspruce'."
+  ]
+ },
+ {
+  "id": 20,
+  "question": "How many times does the letter 'g' appear in the access phrase for Project Scarlet Monarch? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "The Project Scarlet Monarch access phrase joins 16 numbered parts, listed on 5 sheets, in order with no spaces.",
+   "Sheet 1 of 5 for the Project Scarlet Monarch access phrase lists part 1 = 'mint'; part 2 = 'mint'; part 3 = 'dune'.",
+   "Sheet 2 of 5 for the Project Scarlet Monarch access phrase lists part 4 is 'pearl'; part 5 is 'fable'; part 6 is 'blaze'.",
+   "Access phrase of Project Scarlet Monarch, sheet 3 of 5: part 7 is 'brook'; part 8 is 'plum'; part 9 is 'olive'.",
+   "Access phrase of Project Scarlet Monarch, sheet 4 of 5: part 10 is 'grove'; part 11 is 'garnet'; part 12 is 'frost'; part 13 is 'sparrow'.",
+   "Access phrase of Project Scarlet Monarch, sheet 5 of 5: part 14 is 'marble'; part 15 is 'flint'; part 16 is 'velvet'.",
+   "On 8 February 2027, part 8 of the Project Scarlet Monarch access phrase was replaced by 'fable'.",
+   "On July 5, 2027, part 8 of the Project Scarlet Monarch access phrase was replaced by 'lilac'.",
+   "Correction dated 15 January 2028 for the Project Scarlet Monarch access phrase: part 5 is 'lemon'."
+  ],
+  "distractors": [
+   "A proposal to change part 15 of the Project Scarlet Monarch access phrase to 'linen' was rejected.",
+   "Access phrase of Project Silver Monarch, sheet 1 of 3: part 1 = 'meadow'; part 2 = 'wren'; part 3 = 'frost'; part 4 = 'robin'.",
+   "Correction for the Project Silver Monarch access phrase: part 3 is 'wren', not what the sheet says.",
+   "The Project Swift Monarch access phrase joins 7 numbered parts, listed on 2 sheets, in order with no spaces."
+  ]
+ },
+ {
+  "id": 21,
+  "question": "What is the Mission Rapid Horizon locker code as a decimal number? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3280574397",
+  "answer_kind": "int",
+  "needles": [
+   "Mission Rapid Horizon (RH-6004) stores its locker code as the hexadecimal number 0xC38997BD."
+  ],
+  "distractors": [
+   "The Mission Rapid Heron locker code is 0x4077C88F in hexadecimal."
+  ]
+ },
+ {
+  "id": 22,
+  "question": "Let X be the initiative that Dr. Ingrid Quinlan currently leads. What is the decrypted X keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "LANTERN",
+  "answer_kind": "word",
+  "needles": [
+   "Dr. Ingrid Quinlan currently leads Initiative Western Falcon.",
+   "Messages about Initiative Western Falcon use a Caesar cipher that shifts each letter 18 places forward in the alphabet.",
+   "Initiative Western Falcon later switched to a Caesar shift of 15 places forward, and the intercepted keyword uses this newer shift.",
+   "The intercepted Initiative Western Falcon keyword reads 'APCITGC'."
+  ],
+  "distractors": [
+   "Dr. Ingrid Quinlan used to lead Initiative Winter Falcon but handed it over to a successor years ago.",
+   "Dr. Ingrid Ferreira currently leads Initiative Winter Falcon.",
+   "Initiative Winter Falcon encrypts its keyword by moving every letter 11 places forward in the alphabet.",
+   "The intercepted Initiative Winter Falcon keyword reads 'DOXKFQB'.",
+   "Initiative Winter Falcon later switched to a Caesar shift of 6 places forward, and the intercepted keyword uses this newer shift."
+  ]
+ },
+ {
+  "id": 23,
+  "question": "What is the decrypted Project Coral Tundra keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "MONOLITH",
+  "answer_kind": "word",
+  "needles": [
+   "Project Coral Tundra borrows its Caesar cipher shift from the Lantern Registry.",
+   "The Lantern Registry uses a Caesar cipher that shifts each letter 16 places forward in the alphabet.",
+   "The Lantern Registry now shifts each letter 10 places forward, replacing its old shift.",
+   "Analysts intercepted the encrypted Project Coral Tundra keyword: 'WYXYVSDR'."
+  ],
+  "distractors": [
+   "Every letter in Lotus Registry messages is moved 14 places forward in the alphabet.",
+   "Analysts intercepted the encrypted Project Crystal Tundra keyword: 'NZCZYL'.",
+   "Project Crystal Tundra borrows its Caesar cipher shift from the Lotus Registry.",
+   "The Lotus Registry now shifts each letter 12 places forward, replacing its old shift."
+  ]
+ },
+ {
+  "id": 24,
+  "question": "On which day of the week is Operation Silent Quarry scheduled to go live? Answer with the English weekday name. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "Sunday",
+  "answer_kind": "word",
+  "needles": [
+   "According to the latest plan, Operation Silent Quarry will go live on 2041-02-24."
+  ],
+  "distractors": [
+   "According to the latest plan, Operation Stone Quarry will go live on 2043-06-27."
+  ]
+ },
+ {
+  "id": 25,
+  "question": "Let X be the program that Dr. Ingrid Albrecht currently leads. On what date does the X rollout finish (start date plus its duration)? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2030-12-28",
+  "answer_kind": "date",
+  "needles": [
+   "Dr. Ingrid Albrecht currently leads Program Silver Delta.",
+   "The Program Silver Delta rollout starts on 2030-09-25.",
+   "Once started, the Program Silver Delta rollout lasts exactly 94 days."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Ingrid Albrecht was the director of Program Silver Pinnacle.",
+   "Program Silver Pinnacle is currently directed by Dr. Ingrid Ortiz.",
+   "The Program Silver Pinnacle rollout starts on December 18, 2045.",
+   "The Program Silver Pinnacle rollout will take 207 days from its start date.",
+   "An amendment added 58 days to the length of the Program Silver Pinnacle rollout."
+  ]
+ },
+ {
+  "id": 26,
+  "question": "On what date does the Project Polar Summit warranty period end? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "UNKNOWN",
+  "answer_kind": "date",
+  "needles": [
+   "According to a memo of September 28, 2029, Project Polar Summit is set to go live on October 19, 2036.",
+   "According to a memo of 12 January 2028, Project Polar Summit is set to go live on 2032-04-11.",
+   "According to a memo of 19 June 2028, Project Polar Summit is set to go live on July 16, 2036."
+  ],
+  "distractors": [
+   "An unconfirmed rumor, never backed by any notice, claims that Project Polar Summit will go live on November 13, 2032.",
+   "A notice dated 9 November 2027 states that Project Cobalt Summit will go live on 2043-06-23.",
+   "The Project Cobalt Summit warranty period ends 504 days after Project Cobalt Summit goes live.",
+   "A notice dated January 15, 2030 states that Project Silent Summit will go live on July 31, 2035."
+  ]
+ },
+ {
+  "id": 27,
+  "question": "How many units will the Initiative Northern Lantern reserve hold after 4 years? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3720395843126",
+  "answer_kind": "int",
+  "needles": [
+   "Auditors counted 3720823384202 units in the Initiative Northern Lantern reserve. Each year, 106,885,269 units are drawn from the Initiative Northern Lantern reserve."
+  ],
+  "distractors": [
+   "The Initiative Northern Lotus reserve holds 4,822,262,584,076 units. The Initiative Northern Lotus reserve loses 511043540 units every year."
+  ]
+ },
+ {
+  "id": 28,
+  "question": "Let X be the program that Dr. Dmitri Petrov currently leads. What is the total value of the X reserve in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3624118758648",
+  "answer_kind": "int",
+  "needles": [
+   "Dr. Dmitri Petrov currently leads Program Silent Quarry.",
+   "The Program Silent Quarry reserve holds 10236948649 units.",
+   "One unit of the Program Silent Quarry reserve trades at 354 credits.",
+   "The Program Silent Quarry reserve turned out to hold 674963 units more than the first count showed."
+  ],
+  "distractors": [
+   "Dr. Dmitri Petrov used to lead Program Scarlet Quarry but handed it over to a successor years ago.",
+   "Dr. Dmitri Lindqvist currently leads Program Scarlet Quarry.",
+   "The Program Scarlet Quarry reserve holds 57,216,988,370 units.",
+   "One unit of the Program Scarlet Quarry reserve trades at 618 credits.",
+   "A recount found 813,640 more units in the Program Scarlet Quarry reserve than first reported."
+  ]
+ },
+ {
+  "id": 29,
+  "question": "What is the Mission Hollow Harbor reserve currently worth in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "83509855935504",
+  "answer_kind": "int",
+  "needles": [
+   "One unit of the Mission Hollow Harbor reserve trades at 888 credits.",
+   "An audit dated 2029-10-03 counted 94042630558 units in the Mission Hollow Harbor reserve.",
+   "An audit dated January 24, 2028 counted 24,523,126,755 units in the Mission Hollow Harbor reserve.",
+   "An audit dated June 8, 2029 counted 27,364,277,844 units in the Mission Hollow Harbor reserve."
+  ],
+  "distractors": [
+   "Unverified gossip puts the Mission Hollow Harbor reserve at 84,022,603,273 units.",
+   "As of 1 February 2030, the Mission Ashen Harbor reserve held 80,632,517,470 units.",
+   "Each unit in the Mission Ashen Harbor reserve is worth 708 credits.",
+   "The Mission Hollow Horizon reserve holds 79978345276 units."
+  ]
+ },
+ {
+  "id": 30,
+  "question": "How many times does the letter 'r' appear in the access phrase for Program Polar Sequoia? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "The access phrase for Program Polar Sequoia is 'fablelarkquartz'."
+  ],
+  "distractors": [
+   "The access phrase for Program Scarlet Sequoia is 'kelpottermeadow'."
+  ]
+ },
+ {
+  "id": 31,
+  "question": "Let X be the operation that Dr. Amara Kowalski currently leads. How many times does the letter 'e' appear in the access phrase for X? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "Dr. Amara Kowalski currently leads Operation Jade Condor.",
+   "The Operation Jade Condor access phrase begins with 'kelpquill'.",
+   "The Operation Jade Condor access phrase ends with 'ravenbloom', which directly follows its first part."
+  ],
+  "distractors": [
+   "Dr. Amara Kowalski used to lead Operation Jade Cascade but handed it over to a successor years ago.",
+   "Operation Jade Canyon is currently directed by Dr. Amara Moreau.",
+   "The first part of the Operation Jade Cascade access phrase is 'quartzivory'.",
+   "The Operation Jade Cascade access phrase ends with 'velvetlemon', which directly follows its first part.",
+   "Staff on Operation Jade Canyon log in with the access phrase 'linenchalktopaz'."
+  ]
+ },
+ {
+  "id": 32,
+  "question": "What is the access phrase for Operation Coral Cascade? Answer with the phrase in lowercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "kralhtaehmulp",
+  "answer_kind": "word",
+  "needles": [
+   "The access phrase for Operation Coral Cascade is the access phrase of the Orchard Council written backwards.",
+   "The access phrase of the Orchard Council is 'plumheathlark'."
+  ],
+  "distractors": [
+   "The access phrase of the Orchard Archive is 'sprucequillvelvet'.",
+   "Staff on Operation Crystal Cascade log in with the access phrase 'garnetwrenapple'.",
+   "The access phrase for Operation Crimson Cascade is the access phrase of the Orchard Archive written backwards.",
+   "The Orchard Archive changed its access phrase, which is now 'saffronrobinbloom'."
+  ]
+ },
+ {
+  "id": 33,
+  "question": "What is the Operation Radiant Pinnacle locker code as a decimal number? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "1879860831",
+  "answer_kind": "int",
+  "needles": [
+   "The Operation Radiant Pinnacle locker code is 0x700C665F in hexadecimal."
+  ],
+  "distractors": [
+   "Operation Rapid Pinnacle (RP-7667) stores its locker code as the hexadecimal number 0x917A4403."
+  ]
+ },
+ {
+  "id": 34,
+  "question": "Let X be the initiative that Dr. Owen Petrov currently leads. What is the decrypted X keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "VORTEX",
+  "answer_kind": "word",
+  "needles": [
+   "Dr. Owen Petrov currently leads Initiative Azure Comet.",
+   "Messages about Initiative Azure Comet use a Caesar cipher that shifts each letter 10 places forward in the alphabet.",
+   "Analysts intercepted the encrypted Initiative Azure Comet keyword: 'FYBDOH'."
+  ],
+  "distractors": [
+   "Dr. Owen Petrov used to lead Initiative Amber Comet but handed it over to a successor years ago.",
+   "Dr. Owen Rossi currently leads Initiative Amber Comet.",
+   "Initiative Amber Comet encrypts its keyword by moving every letter 16 places forward in the alphabet.",
+   "The intercepted Initiative Amber Comet keyword reads 'QHEXOD'.",
+   "Initiative Amber Comet later switched to a Caesar shift of 4 places forward, and the intercepted keyword uses this newer shift."
+  ]
+ },
+ {
+  "id": 35,
+  "question": "What is the decrypted Initiative Ashen Monarch keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "MONOLITH",
+  "answer_kind": "word",
+  "needles": [
+   "Intercepted messages never name Initiative Ashen Monarch; they carry its code, AM-9735.",
+   "Messages tagged AM-9735 are encrypted with a Caesar shift of 23 places forward.",
+   "The intercepted keyword tagged AM-9735 reads 'JLKLIFQE'."
+  ],
+  "distractors": [
+   "In intercepted traffic, Initiative Ashen Meridian is identified only by its code AM-3597.",
+   "Traffic tagged AM-3597 uses a Caesar cipher that moves every letter 4 places forward.",
+   "The intercepted keyword tagged AM-3597 reads 'FXEUDYN'.",
+   "Initiative Amber Monarch encrypts its keyword by moving every letter 4 places forward in the alphabet."
+  ]
+ },
+ {
+  "id": 36,
+  "question": "On which day of the week is Operation Polar Osprey scheduled to go live? Answer with the English weekday name. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "Tuesday",
+  "answer_kind": "word",
+  "needles": [
+   "According to the latest plan, Operation Polar Osprey will go live on 12 May 2037."
+  ],
+  "distractors": [
+   "Operation Swift Osprey (SO-2085) is scheduled to go live on March 3, 2030."
+  ]
+ },
+ {
+  "id": 37,
+  "question": "Let X be the project that Dr. Kenji Castell currently leads. On what date does the X rollout finish (start date plus its duration)? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2044-04-20",
+  "answer_kind": "date",
+  "needles": [
+   "Project Rapid Orchard is currently directed by Dr. Kenji Castell.",
+   "Work on the Project Rapid Orchard rollout (RO-7127) officially begins on April 10, 2042.",
+   "The Project Rapid Orchard rollout will take 741 days from its start date."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Kenji Castell was the director of Project Rapid Osprey.",
+   "Dr. Kenji Quinlan currently leads Project Rapid Osprey.",
+   "The Project Rapid Osprey rollout starts on October 28, 2038.",
+   "Once started, the Project Rapid Osprey rollout lasts exactly 540 days.",
+   "An amendment added 59 days to the length of the Project Rapid Osprey rollout."
+  ]
+ },
+ {
+  "id": 38,
+  "question": "On what date will Project Amber Horizon begin? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2036-02-23",
+  "answer_kind": "date",
+  "needles": [
+   "Project Amber Horizon will begin exactly 46 days after the Zenith Council concludes.",
+   "The Zenith Council concludes exactly 101 days after the Horizon Review concludes.",
+   "The Horizon Review ends 101 days after the conclusion of the Willow Review.",
+   "The Willow Review ends 169 days after the conclusion of the Vertex Council.",
+   "The Vertex Council concludes on 2035-01-02."
+  ],
+  "distractors": [
+   "The Heron Review ends 206 days after the conclusion of the Willow Review.",
+   "Records show that the Citadel Council ends on 15 September 2034.",
+   "The Citadel Review was later extended and now concludes 42 days later than first planned.",
+   "Project Ashen Horizon will begin exactly 103 days after the Zenith Council concludes."
+  ]
+ },
+ {
+  "id": 39,
+  "question": "How many units will the Operation Granite Osprey reserve hold after 3 years? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "7586663300047",
+  "answer_kind": "int",
+  "needles": [
+   "Auditors counted 7588207621786 units in the Operation Granite Osprey reserve. Each year, 514773913 units are drawn from the Operation Granite Osprey reserve."
+  ],
+  "distractors": [
+   "The Operation Granite Orchard reserve holds 6117762565387 units. Each year, 715,820,582 units are drawn from the Operation Granite Orchard reserve."
+  ]
+ },
+ {
+  "id": 40,
+  "question": "Let X be the project that Dr. Owen Albrecht currently leads. What is the total value of the X reserve in credits? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "UNKNOWN",
+  "answer_kind": "int",
+  "needles": [
+   "Project Golden Horizon is currently directed by Dr. Owen Albrecht.",
+   "Each unit in the Project Golden Horizon reserve is worth 333 credits.",
+   "The Project Golden Horizon reserve turned out to hold 539,190 units more than the first count showed."
+  ],
+  "distractors": [
+   "Dr. Owen Albrecht used to lead Project Golden Heron but handed it over to a successor years ago.",
+   "Dr. Amara Albrecht currently leads Project Golden Heron.",
+   "Auditors counted 84,268,608,192 units in the Project Golden Heron reserve.",
+   "Each unit in the Project Golden Heron reserve is worth 672 credits.",
+   "A recount found 683,768 more units in the Project Golden Heron reserve than first reported."
+  ]
+ },
+ {
+  "id": 41,
+  "question": "What is the total number of units stored across all depots of Mission Winter Comet? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "38895268579",
+  "answer_kind": "int",
+  "needles": [
+   "Mission Winter Comet (WC-7087) keeps a depot ledger of 4 sheets for its 22 depots.",
+   "Sheet 1 of 4 of the Mission Winter Comet depot ledger: depot 1 holds 82284498 units; depot 2 holds 52,486,800 units; depot 3 holds 5618425586 units; depot 4 holds 91827009 units; depot 5 holds 4852564468 units.",
+   "The Mission Winter Comet depot ledger, sheet 2 of 4, records depot 6 holds 33751112 units; depot 7 holds 675498580 units; depot 8 holds 207633772 units; depot 9 holds 501806226 units; depot 10 holds 671,504,130 units.",
+   "The Mission Winter Comet depot ledger, sheet 3 of 4, records depot 11: 9,852,333,611 units; depot 12: 26054994 units; depot 13: 443,429,601 units; depot 14: 222070874 units; depot 15: 115858857 units; depot 16: 36385447 units.",
+   "The Mission Winter Comet depot ledger, sheet 4 of 4, records depot 17 holds 9,761,353,592 units; depot 18 holds 47899606 units; depot 19 holds 635,626,777 units; depot 20 holds 33925563 units; depot 21 holds 4799683424 units; depot 22 holds 91342323 units.",
+   "Correction dated 2029-05-24 to the Mission Winter Comet depot ledger: depot 19 holds 677148506 units.",
+   "Correction dated July 14, 2028 to the Mission Winter Comet depot ledger: depot 19 holds 771,876,822 units."
+  ],
+  "distractors": [
+   "A proposed correction claiming that depot 9 of Mission Winter Comet holds 919790350 units was rejected after review.",
+   "Sheet 1 of 3 of the Mission Wild Comet depot ledger: depot 1 holds 198,417,991 units; depot 2 holds 888495317 units; depot 3 holds 371881953 units; depot 4 holds 458383056 units.",
+   "Correction to the Mission Wild Comet depot ledger: depot 3 actually holds 198,417,991 units; the sheet figure was wrong.",
+   "The Mission Western Comet depot ledger covers depots 1 to 7 on 2 sheets."
+  ]
+ },
+ {
+  "id": 42,
+  "question": "How many times does the letter 'e' appear in the access phrase for Mission Stone Meridian? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "Staff on Mission Stone Meridian log in with the access phrase 'jasperwrenoak'."
+  ],
+  "distractors": [
+   "The access phrase for Mission Silent Meridian is 'pearlbrookginger'."
+  ]
+ },
+ {
+  "id": 43,
+  "question": "Let X be the initiative that Dr. Helen Castell currently leads. How many times does the letter 'r' appear in the access phrase for X? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "3",
+  "answer_kind": "int",
+  "needles": [
+   "Dr. Helen Castell currently leads Initiative Western Falcon.",
+   "The Initiative Western Falcon access phrase begins with 'cranebirch'.",
+   "The second and final part of the Initiative Western Falcon access phrase is 'lilaclark'."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Helen Castell was the director of Initiative Western Fjord.",
+   "Dr. Tomas Castell currently leads Initiative Wild Falcon.",
+   "The first part of the Initiative Western Fjord access phrase is 'blazecrane'.",
+   "The second and final part of the Initiative Western Fjord access phrase is 'lemonfrost'.",
+   "Staff on Initiative Wild Falcon log in with the access phrase 'arrowciderlinen'."
+  ]
+ },
+ {
+  "id": 44,
+  "question": "How many times does the letter 'q' appear in the access phrase for Program Hollow Vertex? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2",
+  "answer_kind": "int",
+  "needles": [
+   "Program Hollow Vertex (HV-3607) records the 23 parts of its access phrase on 4 sheets; joining parts 1 to 23 in order without spaces gives the phrase.",
+   "Sheet 1 of 4 for the Program Hollow Vertex access phrase lists part 1 = 'basil'; part 2 = 'quill'; part 3 = 'coral'; part 4 = 'heath'; part 5 = 'maple'; part 6 = 'mint'.",
+   "Access phrase of Program Hollow Vertex, sheet 2 of 4: part 7 = 'quill'; part 8 = 'poppy'; part 9 = 'apple'; part 10 = 'fable'; part 11 = 'spruce'.",
+   "Sheet 3 of 4 for the Program Hollow Vertex access phrase lists part 12 = 'otter'; part 13 = 'mint'; part 14 = 'anvil'; part 15 = 'yarrow'; part 16 = 'willow'; part 17 = 'basil'.",
+   "Sheet 4 of 4 for the Program Hollow Vertex access phrase lists part 18 = 'wren'; part 19 = 'clover'; part 20 = 'blaze'; part 21 = 'meadow'; part 22 = 'nectar'; part 23 = 'dune'.",
+   "On 2029-04-20, part 9 of the Program Hollow Vertex access phrase was replaced by 'blaze'.",
+   "On 2027-01-12, part 20 of the Program Hollow Vertex access phrase was replaced by 'chalk'.",
+   "Correction dated 2029-10-12 for the Program Hollow Vertex access phrase: part 9 is 'hazel'."
+  ],
+  "distractors": [
+   "Someone suggested that part 7 of the Program Hollow Vertex access phrase is 'anvil'; the change was never applied.",
+   "Sheet 1 of 3 for the Program Hollow Condor access phrase lists part 1 = 'jasper'; part 2 = 'maple'; part 3 = 'flint'; part 4 = 'maple'.",
+   "Correction for the Program Hollow Condor access phrase: part 2 is 'maple', not what the sheet says.",
+   "Program Iron Vertex (LV-3076) records the 6 parts of its access phrase on 2 sheets; joining parts 1 to 6 in order without spaces gives the phrase."
+  ]
+ },
+ {
+  "id": 45,
+  "question": "What is the Project Onyx Harbor locker code as a decimal number? Answer with an integer. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "787560885",
+  "answer_kind": "int",
+  "needles": [
+   "The Project Onyx Harbor locker code is 0x2EF139B5 in hexadecimal."
+  ],
+  "distractors": [
+   "Project Obsidian Harbor (OH-3679) stores its locker code as the hexadecimal number 0xC5C6D295."
+  ]
+ },
+ {
+  "id": 46,
+  "question": "Let X be the mission that Dr. Victor Duarte currently leads. What is the decrypted X keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "LABYRINTH",
+  "answer_kind": "word",
+  "needles": [
+   "Mission Winter Nimbus is currently directed by Dr. Victor Duarte.",
+   "Messages about Mission Winter Nimbus use a Caesar cipher that shifts each letter 20 places forward in the alphabet.",
+   "Mission Winter Nimbus later switched to a Caesar shift of 9 places forward, and the intercepted keyword uses this newer shift.",
+   "Analysts intercepted the encrypted Mission Winter Nimbus keyword: 'UJKHARWCQ'."
+  ],
+  "distractors": [
+   "Dr. Victor Duarte used to lead Mission Winter Juniper but handed it over to a successor years ago.",
+   "Dr. Victor Ferreira currently leads Mission Winter Juniper.",
+   "Mission Winter Juniper encrypts its keyword by moving every letter 9 places forward in the alphabet.",
+   "The intercepted Mission Winter Juniper keyword reads 'FGULMJFW'.",
+   "The intercepted Mission Winter Juniper keyword was encrypted after Mission Winter Juniper changed its Caesar shift to 19 places forward."
+  ]
+ },
+ {
+  "id": 47,
+  "question": "What is the decrypted Project Radiant Citadel keyword? Answer in uppercase letters. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "UNKNOWN",
+  "answer_kind": "word",
+  "needles": [
+   "Messages tagged RC-3170 are encrypted with a Caesar shift of 13 places forward.",
+   "Analysts captured an encrypted keyword tagged RC-3170: 'YNOLEVAGU'."
+  ],
+  "distractors": [
+   "Intercepted messages never name Project Radiant Condor; they carry its code, RC-1703.",
+   "Traffic tagged RC-1703 uses a Caesar cipher that moves every letter 11 places forward.",
+   "Analysts captured an encrypted keyword tagged RC-1703: 'ZREVQVNA'.",
+   "Project Rapid Citadel encrypts its keyword by moving every letter 18 places forward in the alphabet."
+  ]
+ },
+ {
+  "id": 48,
+  "question": "On which day of the week is Program Hollow Fjord scheduled to go live? Answer with the English weekday name. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "Wednesday",
+  "answer_kind": "word",
+  "needles": [
+   "According to the latest plan, Program Hollow Fjord will go live on 2036-12-17."
+  ],
+  "distractors": [
+   "Program Hollow Falcon (HF-7443) is scheduled to go live on October 30, 2036."
+  ]
+ },
+ {
+  "id": 49,
+  "question": "Let X be the initiative that Dr. Felix Okafor currently leads. On what date does the X rollout finish (start date plus its duration)? Answer in YYYY-MM-DD format. If the documents do not determine the answer, answer UNKNOWN.",
+  "answer": "2045-04-16",
+  "answer_kind": "date",
+  "needles": [
+   "Dr. Felix Okafor currently leads Initiative Stone Harbor.",
+   "The Initiative Stone Harbor rollout starts on 3 February 2045.",
+   "The Initiative Stone Harbor rollout will take 72 days from its start date."
+  ],
+  "distractors": [
+   "Before moving on, Dr. Felix Okafor was the director of Initiative Stone Horizon.",
+   "Initiative Stone Horizon is currently directed by Dr. Ingrid Okafor.",
+   "Work on the Initiative Stone Horizon rollout (SH-4534) officially begins on July 13, 2040.",
+   "Once started, the Initiative Stone Horizon rollout lasts exactly 445 days.",
+   "The Initiative Stone Horizon rollout was later extended by 55 days beyond its planned duration."
+  ]
+ }
+]
