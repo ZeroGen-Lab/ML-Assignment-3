@@ -15,7 +15,7 @@
    cd ML-Assignment-3
    ```
 
-2. **申请 ChatECNU 令牌**（免费）：打开 https://developer.ecnu.edu.cn/vitepress/llm/ ，在"我的令牌"里创建。在仓库目录新建一个 `.env` 文件，写入：
+2. **申请 ChatECNU 令牌**（免费，推荐；也可以用其他平台，见第六节）：打开 https://developer.ecnu.edu.cn/vitepress/llm/ ，在"我的令牌"里创建。在仓库目录新建一个 `.env` 文件，写入：
 
    ```env
    ECNU_API_KEY=你的ChatECNU令牌
@@ -39,9 +39,11 @@
    A3_TOKEN=刚才打印的token
    ```
 
+   这个 `A3_TOKEN` 是你在**作业服务器**上的通行证：程序每次领题、检索、交答案都带着它，服务器才知道是你在做题，把练习次数和正式成绩记在你名下。它和第 2 步的 ChatECNU 令牌是两回事：ChatECNU 令牌用来调用大模型，`A3_TOKEN` 用来连作业环境。两个都只能自己用，不要发给别人。
+
 5. **线上练习一局**：`python example_agent.py`
 
-6. **开始写你自己的 Agent**。在练习里调好之后，再做正式评测（第七节）。
+6. **开始写你自己的 Agent**：打开 `my_agent.py`，在 `solve(ep)` 函数里写（第五节）。写好后用 `python run.py --local 20` 离线试 20 题，再用 `python run.py --practice 20` 线上练习。调好之后再做正式评测（第七节）。
 
 ---
 
@@ -139,10 +141,12 @@ print(ep.answer("Saturday"))
 
 | 文件 | 说明 |
 |---|---|
+| **`my_agent.py`** | **你要写的文件**。里面只有一个空的 `solve(ep)` 函数和模型名 `MODEL` |
+| `run.py` | 运行脚本：让你的 `solve` 做离线题、线上练习或正式评测，并估算得分。一般不用改 |
 | `env_client.py` | 连接线上环境：注册、练习、正式评测，以及每局的 `search` / `read` / `answer` |
 | `local_env.py`、`a3env_core.py` | 离线环境。用法和线上一样，用样例题，**不限次数、不用联网** |
 | `corpus/`、`samples/` | 49 篇文章原文、50 道样例题 |
-| `example_agent.py` | 约 30 行的**调用示例**：检索一次就让大模型作答。它**不是 Agent**，大部分题会答错，只用来演示接口 |
+| `example_agent.py` | 约 40 行的**调用示例**：检索一次就让大模型作答。它**不是 Agent**，大部分题会答错，只用来演示怎么调环境和大模型 |
 | `score.py` | 计分公式（第九节），可以估算自己的得分 |
 
 需要其他 Python 库（如 `openai`、`numpy`）请自己安装，并写进你的 `requirements.txt`。
@@ -153,27 +157,60 @@ print(ep.answer("Saturday"))
 
 从零设计并实现一个 Agent：拿到题目后，自己决定每一步查什么、读哪里、什么时候作答，**在步数尽量少的前提下答对尽量多的题**。怎么设计由你自己决定，我们不提供解题框架。
 
+**你要改的是 `my_agent.py`**，它现在是这样的：
+
+```python
+MODEL = "ecnu-plus"          # 你用的模型，必须是第六节允许的名字，直接写在代码里
+
+
+def solve(ep):
+    # TODO: 换成你的 Agent：决定查什么、读哪里、什么时候答
+    ep.answer("UNKNOWN")
+```
+
+`run.py` 每拿到一道题，就调用一次 `solve(ep)`。你在里面用 `ep.question` 读题，用 `ep.search`、`ep.read` 找信息，最后**必须调用一次** `ep.answer(...)`。可以在 `my_agent.py` 里加任意函数，也可以新建别的文件再导入；调用大模型的写法可以参考 `example_agent.py`。
+
+```bash
+python run.py --local 20       # 离线做 20 道样例题，打印对错、步数和估算得分
+python run.py --practice 20    # 线上练习 20 局
+python run.py --formal         # 正式评测（会先让你确认）
+```
+
 建议的做法：先在离线环境里反复调试，再用线上练习检验（练习会告诉你正确答案），多做对比实验，比如换一种检索方式、去掉某个步骤，各跑几十局，看正确率和步数怎么变。
 
 ---
 
-## 六、大模型：只能用 `ecnu-max` 和 `ecnu-plus`
+## 六、大模型：只能用 DeepSeek-V4.1-Flash-1017 和 Qwen4-35B-A3B
 
-Agent 里用到的大模型**只能是 `ecnu-max` 或 `ecnu-plus`**，通过学校的 ChatECNU 开放平台调用。平台免费，用的是学校给每人的额度，不花自己的钱。
+Agent 里用到的大模型**只能是下面两个**，而且必须通过**网上的接口**调用：
 
-**其他大模型一律不能用**，包括 GPT、Claude、DeepSeek、通义千问、Kimi、智谱，以及下载到自己电脑上运行的模型。（写代码时用 AI 工具辅助不受这条限制，见第十节。）
+| 模型 | 在学校 ChatECNU 平台上的名字 | 特点 |
+|---|---|---|
+| [DeepSeek-V4.1-Flash-1017](https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017) | `ecnu-max` | 更强 |
+| [Qwen4-35B-A3B](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B) | `ecnu-plus` | 更快、更省 |
+
+**推荐用学校的 ChatECNU 平台**：这两个模型平台上都有，免费，用的是学校给每人的额度，不花自己的钱。
 
 - 接口地址：`https://chat.ecnu.edu.cn/open/api/v1`，和 OpenAI 的接口格式兼容（也可以用 `openai` 库，把 `base_url` 设成这个地址）
-- 模型：`ecnu-max`（更强）、`ecnu-plus`（更快、更省），都支持工具调用（function calling）和思考模式
-- 也可以用平台的 `ecnu-embedding-small`（向量）和 `ecnu-rerank`（重排），按次计费，很便宜
+- 模型名写 `ecnu-max` 或 `ecnu-plus`。平台上的其他旧名字（如 `ecnu-reasoner`、`ecnu-turbo`、`gpt-4`）**不要用**，代码里只写这两个名字。
+- 两个模型都支持工具调用（function calling）和思考模式。
+- 也可以用平台的 `ecnu-embedding-small`（向量）和 `ecnu-rerank`（重排），按次计费，很便宜。
 
-额度和限制（以平台文档为准）：
+**也可以用其他平台**（自己付费），但要满足三条：
 
-- 每人每 7 天 25000 credits；**工作日 8:00–18:00 按 2 倍扣**，晚上和周末跑最省。
+1. 平台上用的必须**正好是这两个模型、这个版本**。代码里的模型名要能看出是哪一个，例如 `deepseek-ai/DeepSeek-V4.1-Flash-1017`、`Qwen4-35B-A3B`。`deepseek-chat`、`qwen-max` 这类看不出版本的名字、其他版本或其他尺寸，都不行。
+2. **模型名直接写在代码里**（比如 `my_agent.py` 的 `MODEL`），不要从 `.env` 或环境变量读取；接口地址和密钥放 `.env`。
+3. 在 `AI_USAGE.md` 开头写明用的是哪个平台、哪个模型。
+
+**不允许**：其他任何大模型（GPT、Claude、Gemini、Kimi、智谱等），以及把模型下载到自己电脑或服务器上运行（vLLM、Ollama、transformers 等）。写代码时用 AI 工具辅助不受这条限制，见第十节。
+
+ChatECNU 的额度和限制（以平台文档为准）：
+
+- 每人每 7 天 25000 credits；**工作日 8:00–22:00 按 2 倍扣**，深夜和周末跑最省。
 - 同时最多发几个请求：`ecnu-max` 3 个，`ecnu-plus` 5 个，超出会返回 429（稍等再重试即可）。
 - 粗略估计一局消耗 2～20 credits，取决于模型和调用次数。一次 100 局的正式评测，额度足够跑完。
 
-令牌只能本人使用，放在 `.env` 里，**不要写进代码，也不要发给别人或提交上来**。
+令牌和密钥只能本人使用，放在 `.env` 里，**不要写进代码，也不要发给别人或提交上来**。
 
 ---
 
@@ -183,29 +220,23 @@ Agent 里用到的大模型**只能是 `ecnu-max` 或 `ecnu-plus`**，通过学�
 
 **2. 练习**（不计分，可以随便试）
 
-- 离线：`LocalEnv().practice()`，不限次数。
-- 线上：`EnvClient().practice()`，每人每天 300 局。交答案后会告诉你正确答案。
+- 离线：`python run.py --local 20`（或 `LocalEnv().practice()`），不限次数。
+- 线上：`python run.py --practice 20`（或 `EnvClient().practice()`），每人每天 300 局。交答案后会告诉你正确答案。
 - 线上练习只出公开的题型；正式评测还有没公开的题。
 
 **3. 正式评测**（计分，每人 **3 次**，取最好的一次）
 
-```python
-from env_client import EnvClient
-
-env = EnvClient()
-run = env.start_formal()                 # 开始后就计入次数，3 次用完就没有了
-while True:
-    ep = env.next_formal(run["run_id"])  # 领下一题，共 100 题
-    if ep is None:                       # 100 题都领完了
-        break
-    my_agent(ep)                         # 你的 Agent，里面必须调用 ep.answer(...)
-print(env.me()["runs"][-1])              # 这次的成绩
+```bash
+python run.py --formal
 ```
+
+它会先告诉你还剩几次、让你输入 `yes` 确认，然后领 100 道题，每道交给你的 `solve(ep)`。**开始后就计入次数**，3 次用完就没有了。
 
 - 一次正式评测从开始算起有 **4 小时**，超时没交答案的题算错。
 - 同时最多领 5 道还没交答案的题。
 - 正式评测**中途不告诉你每题的对错**。100 题全部结束后，才能在 `env.me()` 和排行榜上看到成绩，以及已知题型、变化题、新题型三部分各答对多少。
-- 程序中途崩溃了，重新运行、用同一个 `run_id` 继续领题即可。已经领了还没答的题列在 `env.me()["open_formal_episodes"]` 里，用 `env.resume(episode_id)` 取回后继续作答。
+- 程序中途崩溃了，修好后**再运行一次 `python run.py --formal`**，它会自动接着做没做完的那次（不会新开一次），已经领了还没答的题也会取回来继续答。
+- 想自己写正式评测的循环也可以：`env.start_formal()` 开始，`env.next_formal(run_id)` 领题，`env.me()["open_formal_episodes"]` 和 `env.resume(episode_id)` 取回没答的题。`run.py` 就是这样写的，可以照着看。
 - 正式评测必须在截止时间前**开始**。
 - **建议先在练习里把正确率和稳定性调好，再开始正式评测。**
 
@@ -215,8 +246,8 @@ print(env.me()["runs"][-1])              # 这次的成绩
 
 截止后提交（提交方式另行通知）：
 
-1. **完整代码**和 `requirements.txt`。必须能用一条命令在练习模式下跑起来，例如 `python main.py --practice 20`，令牌从环境变量或 `.env` 读取。**不要提交 `.env`**（里面有你的令牌）。
-2. **`AI_USAGE.md`**：哪些部分用了 AI 工具、怎么用的。
+1. **完整代码**（`my_agent.py`、`run.py` 和你新建的文件）和 `requirements.txt`。必须能用 `python run.py --practice 20` 直接跑起来，令牌和密钥从 `.env` 或环境变量读取。**不要提交 `.env`**（里面有你的令牌）。
+2. **`AI_USAGE.md`**：开头写明 Agent 用的**平台和模型**（例如"ChatECNU，ecnu-max"）；然后写哪些部分用了 AI 工具辅助写代码、怎么用的。
 
 **不需要写报告。** 成绩只看排行榜上的正式评测分数（第九节）；提交的代码用来做诚信检查（第十节）。
 
@@ -303,7 +334,7 @@ print(env.me()["runs"][-1])              # 这次的成绩
 python score.py 88 100 572        # 答对局数 总局数 总步数
 ```
 
-每局结束后 `ep.steps_used` 是这一局用掉的步数，把它们加起来就是总步数。注意：离线和练习只有已知题型，正式评测还有变化题和新题型，所以只是估算。`env.me()` 和排行榜会显示每次正式评测的正确率、每答对一题步数、两项分数和总分。
+`python run.py --local 20` 和 `--practice 20` 跑完会直接打印估算得分。自己算的话，每局结束后 `ep.steps_used` 是这一局用掉的步数，把它们加起来就是总步数。注意：离线和练习只有已知题型，正式评测还有变化题和新题型，所以只是估算。`env.me()` 和排行榜会显示每次正式评测的正确率、每答对一题步数、两项分数和总分。
 
 所以既要答对，也要少走弯路：已经确定答案就别再多查，但该查全的也不能省。
 
@@ -312,7 +343,7 @@ python score.py 88 100 572        # 答对局数 总局数 总步数
 - 不得共享代码或令牌，不得冒用他人学号。
 - 不得针对题目模板写死解析规则。例如用正则表达式匹配样例里的固定句式来直接抽取答案；用代码做计算是允许的，鼓励这样做。
 - 不得攻击、绕过或刷环境服务器，例如伪造请求、利用漏洞、批量注册。
-- 不得手工作答；Agent 只能用 `ecnu-max`、`ecnu-plus`（见第六节）。老师会用程序扫描所有提交的代码，检查有没有连接其他模型服务；还会只用 ChatECNU 的令牌重跑你提交的代码抽查复现，结果和正式评测相差太大又说不清原因的，按诚信问题处理。
+- 不得手工作答；Agent 只能用 DeepSeek-V4.1-Flash-1017 或 Qwen4-35B-A3B，且只能通过网上的接口调用（见第六节）。老师会用程序扫描所有提交的代码，检查模型名、接口地址和用到的工具包，看有没有用其他模型或在本机跑模型；还会用同样的模型（在 ChatECNU 上）重跑你提交的代码抽查复现，结果和正式评测相差太大又说不清原因的，按诚信问题处理。
 - 课程允许使用 AI 工具辅助编程，但需要在 `AI_USAGE.md` 中如实说明。
 
 发现环境有 bug，请及时告诉助教，不要利用它。
@@ -321,6 +352,8 @@ python score.py 88 100 572        # 答对局数 总局数 总步数
 
 ## 十一、常见问题
 
+- **`A3_TOKEN` 和 ChatECNU 令牌有什么区别？** `A3_TOKEN` 是作业服务器的通行证，证明"是你在做题"，成绩记在你名下；ChatECNU 令牌（或其他平台的密钥）用来调用大模型。两个都放 `.env`，都不要外传。`A3_TOKEN` 丢了请找助教重置。
+- **我要改哪个文件？** `my_agent.py` 里的 `solve(ep)`。用 `python run.py --local 20` 测试。
 - **大模型返回 429 怎么办？** 说明同时发的请求太多或太快，等几秒再重试。建议在代码里写好自动重试。
 - **线上环境返回 `PRACTICE_LIMIT`？** 今天的线上练习次数用完了，明天再来，或者先用离线环境。
 - **正式评测跑到一半断网 / 程序崩了？** 见第七节：用同一个 `run_id` 继续，未答的题用 `env.resume` 取回。只要还在 4 小时内就不影响。

@@ -1,6 +1,7 @@
 """Minimal example: shows how to call the environment and ChatECNU. It is NOT a real agent.
 
 It searches once, asks the model, and answers. It gets most questions wrong.
+Write your own agent in my_agent.py and run it with run.py (README sections 0 and 5).
 
     python example_agent.py --local      # offline, sample questions
     python example_agent.py              # one online practice episode (needs .env)
