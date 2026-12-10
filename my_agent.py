@@ -11,7 +11,7 @@ run.py calls solve(ep) once for every question:
 solve(ep) must call ep.answer(...) exactly once. You may add helper functions and other files.
 
 Model: the agent may only use one of the two allowed models (README section 6). Write its name
-here, in the code, not in .env, so that it can be checked.
+here.
 """
 
 MODEL = "ecnu-plus"

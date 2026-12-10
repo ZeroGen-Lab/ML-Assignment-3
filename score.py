@@ -1,4 +1,4 @@
-"""The score formula of a formal run (README section 9), for checking your own practice runs.
+"""The score formula of a formal run (README section 8), for checking your own practice runs.
 
     python score.py 88 100 572          # correct episodes, total episodes, total steps
     from score import score; print(score(correct=88, episodes=100, steps=572))
